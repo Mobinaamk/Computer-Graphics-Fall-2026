@@ -52,7 +52,7 @@ Click to look around, use W/A/S/D or arrow keys to walk, F9 to switch camera mod
 |---|---|
 | Whole plot, gate and circulation | `Ground.cpp`, `Layout.h`, `MyZone.cpp` cover the site and connect the entrance, terminal, tower, platform and first boarding vestibule. Verify appearance and open areas overhead in the native viewer. |
 | Four main models with at least eight components each | Terminal has 424 window leaf boxes alone. Tower has 52 window leaf boxes. Platform has 16 canopy columns in addition to its roof, deck, access and fixtures. Train has 32 wheels, 16 axles and eight bogie frames before counting the body, nose, doors and windows. |
-| Landmark | Facade clock backplate 4.27 m high, clock case diameter 4.14 m. 20 components include the backplate, side trim, housing, face, twelve hour marks, hands and hub. Street readability awaits native visual review. |
+| Landmark | Facade clock backplate 4.27 m high, clock case diameter 4.14 m. 20 components include the backplate, side trim, housing, face, twelve hour marks, hands and hub. The housing independently exceeds 4 m in diameter. The assembly is mounted to the entrance facade and its backplate spans approximately Y=4.62–8.89 m. The existing official street screenshot shows the assembled design before the final contact fixes. |
 | Basic transformations | `place` translates and rotates. `box` scales unit boxes. The deck, canopy crossbeam and facade clock backplate each use three unequal scale factors. Wheels and platform braces rotate about X. |
 | Off-centre rotations | Terminal door uses Y rotation at 32 degrees and train door uses Y rotation at 78 degrees. Each uses `T(p) R T(-p)` and remains static. |
 | Reusable composites | 169 CustomWindow instances (106 terminal, 13 tower, 50 train), six CustomLamp instances and six CustomBench instances. Windows vary in size and yaw, while lamps and benches vary in yaw. |
@@ -94,6 +94,10 @@ Plot
 ```
 
 Changing either root transform moves every descendant. Individual component dimensions are applied at the leaf boxes.
+
+## Architectural construction review
+
+The front canopy columns sit outside the entrance stair footprint and have their own concrete plinths. The columns meet the canopy underside. The control tower cap bears on the shaft, and the clock face and hub slightly overlap their supporting parts to avoid visible seams.
 
 ## Static site circulation
 

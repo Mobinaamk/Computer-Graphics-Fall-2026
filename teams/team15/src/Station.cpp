@@ -40,7 +40,7 @@ void facadeClock() {
     for (const float x : {-2.17f,2.17f}) box(x,0,.04f,.085f,4.16f,.10f,steel);
     place(0,0,.05f); glRotatef(90,1,0,0); color(steel);
     citylab::shapes::cylinder(2.07f,.25f,40); endPlace();
-    place(0,0,.302f); glRotatef(90,1,0,0); color(white);
+    place(0,0,.297f); glRotatef(90,1,0,0); color(white);
     citylab::shapes::cylinder(1.92f,.045f,40); endPlace();
     for (int i=0;i<12;++i) {
         place(0,0,.375f); glRotatef(i*30.f,0,0,1);
@@ -53,7 +53,7 @@ void facadeClock() {
         box(0,length/2,0,.105f,length,.075f,navy);
         endPlace();
     }
-    place(0,0,.348f); glRotatef(90,1,0,0); color(steel);
+    place(0,0,.339f); glRotatef(90,1,0,0); color(steel);
     citylab::shapes::cylinder(.16f,.13f,16); endPlace();
 }
 
@@ -124,7 +124,11 @@ void terminal() {
     box(0,3.39f,18.02f,11.4f,.56f,.13f,navy);
     place(0,3.39f,18.02f); lettering("RAILWAY STATION",.074f,.071f,white); endPlace();
     for (const float x : {-3.f,0.f,3.f}) box(x,3.058f,16.6f,1.5f,.05f,.18f,white);
-    for(int s: {-1,1}) cylinder(s*5.4f,.3f,17.3f,.22f,2.75f,steel);
+    for (const float side : {-1.f,1.f}) {
+        // These columns are outside the entrance steps and bear on their own plinths.
+        box(side*5.4f,.15f,17.3f,.67f,.30f,.67f,paving);
+        cylinder(side*5.4f,.30f,17.3f,.22f,2.79f,steel);
+    }
     for(int i=0;i<3;++i) {
         box(-9+3*i,.8f,-8,2.5f,1.0f,1.1f,navy);
         box(-9+3*i,1.45f,-8,2.4f,.3f,1.2f,paving);
@@ -163,7 +167,7 @@ void controlTower() {
     box(0,2.51f,4.06f,2.14f,.15f,.18f,navy);
     box(0,2.49f,4.35f,2.48f,.18f,.85f,navy);
     box(0,.10f,4.58f,2.50f,.19f,.40f,paving);
-    box(0,7,0,12,.55f,12,navy);
+    box(0,6.99f,0,12,.59f,12,navy);
     box(0,8.5f,0,11,2.5f,11,steel);
     for(int side=0;side<4;++side) {
         place(0,8.5f,0,90.0f*side);
