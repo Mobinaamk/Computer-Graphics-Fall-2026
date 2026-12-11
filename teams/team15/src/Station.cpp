@@ -42,8 +42,9 @@ void facadeClock() {
     citylab::shapes::cylinder(2.07f,.25f,40); endPlace();
     place(0,0,.297f); glRotatef(90,1,0,0); color(white);
     citylab::shapes::cylinder(1.92f,.045f,40); endPlace();
+    // Seat the hour marks just inside the front of the clock face.
     for (int i=0;i<12;++i) {
-        place(0,0,.375f); glRotatef(i*30.f,0,0,1);
+        place(0,0,.372f); glRotatef(i*30.f,0,0,1);
         box(0,1.67f,0,i%3 ? .064f : .11f,.24f,.065f,navy);
         endPlace();
     }
